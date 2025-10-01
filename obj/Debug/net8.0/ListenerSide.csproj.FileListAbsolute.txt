@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\bin\Debug\net8.0\ListenerSide.exe
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\bin\Debug\net8.0\ListenerSide.deps.json
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\bin\Debug\net8.0\ListenerSide.runtimeconfig.json
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\bin\Debug\net8.0\ListenerSide.dll
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\bin\Debug\net8.0\ListenerSide.pdb
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\obj\Debug\net8.0\ListenerSide.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\obj\Debug\net8.0\ListenerSide.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\obj\Debug\net8.0\ListenerSide.AssemblyInfo.cs
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\obj\Debug\net8.0\ListenerSide.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\obj\Debug\net8.0\ListenerSide.dll
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\obj\Debug\net8.0\refint\ListenerSide.dll
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\obj\Debug\net8.0\ListenerSide.pdb
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\obj\Debug\net8.0\ListenerSide.genruntimeconfig.cache
+C:\Users\user\Desktop\C++\RulesNetwork\ListenerSide\obj\Debug\net8.0\ref\ListenerSide.dll
